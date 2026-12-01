@@ -107,8 +107,6 @@ low, $[0.8, 1] \to R_5$ very low risk.
 
 ## Installation
 
-> PyPI publication is pending; once published:
-
 ```bash
 pip install tourism-risk
 ```
