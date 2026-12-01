@@ -1,7 +1,7 @@
 # Mathematical Specification — Tourism Travel Safety Risk Assessment Core
 
 **Source of truth** for implementing the computational core (`tourism-risk` library).
-Derived from chapter 4 of the thesis (Шафар_PhD.docx) = article (Шафар_фін.docx), eq. (1)–(9),
+Derived from chapter 4 of the thesis (Шафар_PhD _v5.pdf) = article (Шафар_фін.docx), eq. (1)–(9),
 cross-validated against the published control values and the 327-respondent dataset
 («Експертне оцінювання.xlsx»). All constants below are **configurable defaults**, never hard-coded.
 

@@ -114,7 +114,7 @@ This software accompanies a PhD thesis: the risk model is **chapter 4** (= the
 2025 article, eq. 4.2–4.9); the platform itself fills **section 5.3**
 ("Development of the software module") and its verification feeds
 **section 5.4** ("Verification and testing"). The computational core is
-built as a standalone open-source library (PyPI publication pending) so researchers and tourism
+built as a standalone open-source library ([`tourism-risk` on PyPI](https://pypi.org/project/tourism-risk/)) so researchers and tourism
 managers can apply the model without the web layer — see
 [`core/README.md`](core/README.md) and
 [`docs/Software_Development_Plan.md`](docs/Software_Development_Plan.md).

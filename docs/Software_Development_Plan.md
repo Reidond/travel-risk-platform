@@ -1,6 +1,6 @@
 # Software Development Plan: Web Application "Intelligent Analytical Platform for Tourism Travel Safety Risk Assessment"
 
-**Basis:** Chapter 4 of the PhD thesis (Шафар_PhD.docx) = the article Шафар_фін.docx
+**Basis:** Chapter 4 of the PhD thesis (Шафар_PhD _v5.pdf) = the article Шафар_фін.docx
 **Role in the thesis:** the developed software fills section 5.3 "Development of the software module" and feeds section 5.4 "Verification and testing"
 **Format:** web application + public open-source library of the computational core
 **Version:** 2.0 — updated based on agreements with the scientific supervisor on 10.06.2026 (sec. 9)
